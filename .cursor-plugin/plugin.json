@@ -1,0 +1,53 @@
+{
+  "name": "paidsync-linkedin-ads",
+  "displayName": "LinkedIn Ads by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "Campaign management, B2B targeting, lead gen forms, creatives and budgets for LinkedIn Ads: job title, company and industry targeting, matched audiences, conversion tracking, campaign QA and ROAS reporting, from Cursor.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai",
+  "repository": "https://github.com/PaidSync/paidsync-linkedin-ads-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "linkedin ads",
+    "linkedin ads mcp",
+    "linkedin campaign manager",
+    "b2b advertising",
+    "b2b ads",
+    "abm",
+    "account based marketing",
+    "job title targeting",
+    "company targeting",
+    "matched audiences",
+    "lead gen forms",
+    "linkedin lead gen",
+    "sponsored content",
+    "linkedin ads audit",
+    "campaign groups",
+    "conversion tracking",
+    "budgets",
+    "bidding",
+    "cpl",
+    "roas",
+    "ad copy",
+    "campaign management",
+    "paid social",
+    "mcp"
+  ],
+  "category": "marketing",
+  "tags": [
+    "advertising",
+    "marketing",
+    "b2b",
+    "linkedin-ads",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "rules": "./rules/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
