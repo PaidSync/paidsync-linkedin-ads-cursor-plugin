@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-optimize
-description: Optimize LinkedIn Ads with PaidSync: lower cost per lead, move budget to campaigns and audiences that convert, adjust bids, exclude job titles or industries that waste spend, and refresh tired creatives, each change with before and after values. Use to optimize LinkedIn Ads CPL, budgets or bidding.
+description: "Optimize LinkedIn Ads with PaidSync: lower cost per lead, move budget to campaigns and audiences that convert, adjust bids, exclude job titles or industries that waste spend, and refresh tired creatives, each change with before and after values. Use to optimize LinkedIn Ads CPL, budgets or bidding."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

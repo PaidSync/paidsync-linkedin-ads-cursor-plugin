@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-targeting
-description: LinkedIn Ads B2B targeting with PaidSync: job title targeting, job function, seniority, company size, industry and company name targeting, matched audiences, company lists for ABM and audience size estimates. Use for LinkedIn targeting, account based marketing or LinkedIn matched audiences.
+description: "LinkedIn Ads B2B targeting with PaidSync: job title targeting, job function, seniority, company size, industry and company name targeting, matched audiences, company lists for ABM and audience size estimates. Use for LinkedIn targeting, account based marketing or LinkedIn matched audiences."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads
-description: LinkedIn Ads campaign management with PaidSync: campaign groups, campaigns, creatives, B2B targeting by job title, company and industry, lead gen forms, conversion tracking and budgets in LinkedIn Campaign Manager. Use for anything on LinkedIn Ads, B2B paid social or LinkedIn Campaign Manager.
+description: "LinkedIn Ads campaign management with PaidSync: campaign groups, campaigns, creatives, B2B targeting by job title, company and industry, lead gen forms, conversion tracking and budgets in LinkedIn Campaign Manager. Use for anything on LinkedIn Ads, B2B paid social or LinkedIn Campaign Manager."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

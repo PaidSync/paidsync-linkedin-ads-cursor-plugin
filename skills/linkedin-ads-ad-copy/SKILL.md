@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-ad-copy
-description: Write LinkedIn Ads ad copy with PaidSync: sponsored content introductory text, headlines and calls to action for B2B audiences, based on the creatives that already perform. Use for LinkedIn ad copy, B2B ad copy or new LinkedIn creatives.
+description: "Write LinkedIn Ads ad copy with PaidSync: sponsored content introductory text, headlines and calls to action for B2B audiences, based on the creatives that already perform. Use for LinkedIn ad copy, B2B ad copy or new LinkedIn creatives."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-reporting
-description: LinkedIn Ads reporting with PaidSync: performance by campaign group, campaign and creative, demographics by job title, seniority, industry and company, cost per lead, conversions and LinkedIn page statistics. Use for a LinkedIn Ads report or B2B paid social report.
+description: "LinkedIn Ads reporting with PaidSync: performance by campaign group, campaign and creative, demographics by job title, seniority, industry and company, cost per lead, conversions and LinkedIn page statistics. Use for a LinkedIn Ads report or B2B paid social report."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-setup
-description: Connect LinkedIn Ads to Cursor with PaidSync: sign in to the PaidSync LinkedIn Ads MCP server, link LinkedIn Campaign Manager ad accounts through LinkedIn's OAuth, pick the ad account and answer PaidSync plan and support questions. Use for LinkedIn Ads setup or when no ad account is connected.
+description: "Connect LinkedIn Ads to Cursor with PaidSync: sign in to the PaidSync LinkedIn Ads MCP server, link LinkedIn Campaign Manager ad accounts through LinkedIn's OAuth, pick the ad account and answer PaidSync plan and support questions. Use for LinkedIn Ads setup or when no ad account is connected."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

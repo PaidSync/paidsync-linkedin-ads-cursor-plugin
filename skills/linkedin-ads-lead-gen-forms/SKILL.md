@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-lead-gen-forms
-description: LinkedIn lead gen forms with PaidSync: create LinkedIn lead gen forms, attach them to sponsored content campaigns, and report leads and cost per lead (CPL) by campaign and creative. Use for LinkedIn lead gen forms, LinkedIn lead generation or LinkedIn CPL.
+description: "LinkedIn lead gen forms with PaidSync: create LinkedIn lead gen forms, attach them to sponsored content campaigns, and report leads and cost per lead (CPL) by campaign and creative. Use for LinkedIn lead gen forms, LinkedIn lead generation or LinkedIn CPL."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

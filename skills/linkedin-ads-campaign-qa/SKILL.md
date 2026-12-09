@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-campaign-qa
-description: LinkedIn Ads campaign QA with PaidSync: check every live LinkedIn campaign against a launch checklist (results, audience size, end dates, budgets, duplicates, conversion tracking), then fix failures after a dry run and the user's yes. Use before or after a LinkedIn launch or when LinkedIn spend brings no leads.
+description: "LinkedIn Ads campaign QA with PaidSync: check every live LinkedIn campaign against a launch checklist (results, audience size, end dates, budgets, duplicates, conversion tracking), then fix failures after a dry run and the user's yes. Use before or after a LinkedIn launch or when LinkedIn spend brings no leads."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

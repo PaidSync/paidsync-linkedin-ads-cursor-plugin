@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-launch-campaign
-description: Launch a LinkedIn Ads campaign with PaidSync: campaign group, objective, B2B audience, budget, bidding, sponsored content creatives, lead gen form and conversion tracking, built paused as a draft the user approves. Use to create, set up or launch a LinkedIn Ads campaign.
+description: "Launch a LinkedIn Ads campaign with PaidSync: campaign group, objective, B2B audience, budget, bidding, sponsored content creatives, lead gen form and conversion tracking, built paused as a draft the user approves. Use to create, set up or launch a LinkedIn Ads campaign."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-audit
-description: LinkedIn Ads audit with PaidSync: a B2B ads audit of campaign structure, targeting quality, cost per lead, job title and company performance, creative fatigue, conversion tracking and budget pacing, ranked by money at stake. Use for a LinkedIn Ads audit or LinkedIn account review.
+description: "LinkedIn Ads audit with PaidSync: a B2B ads audit of campaign structure, targeting quality, cost per lead, job title and company performance, creative fatigue, conversion tracking and budget pacing, ranked by money at stake. Use for a LinkedIn Ads audit or LinkedIn account review."
 compatibility: Needs the PaidSync LinkedIn Ads MCP server at https://mcp.paidsync.ai/mcp/linkedin-ads with a LinkedIn Ads account connected.
 metadata:
   publisher: PaidSync
